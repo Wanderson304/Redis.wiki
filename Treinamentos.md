@@ -5,5 +5,17 @@
 [Getting started with Redis](https://redis.io/docs/getting-started/) <br>
 [Tutorial Redis](https://www.tutorialspoint.com/redis/index.htm) <br>
 
+[Redis #1 - Introducción de Redis | Jeison Peguero](https://www.youtube.com/watch?v=GU6N8Qk2dBE&list=PLwGP6T2wG3jbsuEYPqCswwlx4aU0qhgW1) <br>
+[[Workshop] MicroServiços, Cache de Dados e Recursos do Redis](https://www.youtube.com/watch?v=bkxA411WFuo) <br>
+[Tarefas em background utilizando Node.js e Redis](https://www.youtube.com/watch?v=mRHpgEF5JGU) <br>
+[Mensageria Pub/Sub na prática com Redis](https://www.youtube.com/watch?v=-KH5w-cUdhw&t=703s) <br>
+[Cache no NodeJS com Redis na Prática](https://www.youtube.com/watch?v=INMLtaqXNBQ) <br>
+[Sistema de filas com pioridades usando Node.js e Redis | Manipulando jobs em background com Bull](https://www.youtube.com/watch?v=GOISMrNzYwQ) <br>
+[Cache com Node.js e Redis](https://www.youtube.com/watch?v=lizqk9gonKI) <br>
+
+[Redis na AWS]() <br>
+[Redis na Azure]() <br>
+[Redis na Google]() <br>
+
 **Outros**
 
