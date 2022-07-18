@@ -13,6 +13,11 @@
 [Sistema de filas com pioridades usando Node.js e Redis | Manipulando jobs em background com Bull](https://www.youtube.com/watch?v=GOISMrNzYwQ) <br>
 [Cache com Node.js e Redis](https://www.youtube.com/watch?v=lizqk9gonKI) <br>
 
+[Aprenda Redis](https://www.udemy.com/course/aprenda-redis/)<br>
+[Como fazer cache usando Nodejs e Redis](https://www.udemy.com/course/node-com-redis/)<br>
+[Redis Bootcamp for Beginners: Get Hands On with Redis.](https://www.udemy.com/course/redis-bootcamp-for-beginners/)<br>
+[Master Redis - From Beginner to Advanced, 20+ hours](https://www.udemy.com/course/masterredis/)<br>
+
 [Redis na AWS]() <br>
 [Redis na Azure]() <br>
 [Redis na Google]() <br>
