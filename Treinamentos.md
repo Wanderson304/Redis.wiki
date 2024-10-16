@@ -15,7 +15,7 @@
 
 [Aprenda Redis](https://www.udemy.com/course/aprenda-redis/)<br>
 [Como fazer cache usando Nodejs e Redis](https://www.udemy.com/course/node-com-redis/)<br>
-[Redis Bootcamp for Beginners: Get Hands On with Redis.](https://www.udemy.com/course/redis-bootcamp-for-beginners/)<br>
+[Redis Expert BooTcamp](https://lp.db4devs.com.br/redis-expert?utm_source=meta&utm_medium=social&utm_campaign=reb&fbclid=IwY2xjawF8Ae1leHRuA2FlbQEwAAEdSVU_q1VHSCXoqjc0IEMueX2YjHQfWoPnkb4b0Oi2AJx1B8NuN9h5UGWX_aem_SomEX4axYF2vpJpbU7KuCQ)<br>
 [Master Redis - From Beginner to Advanced, 20+ hours](https://www.udemy.com/course/masterredis/)<br>
 
 [Redis na AWS]() <br>
