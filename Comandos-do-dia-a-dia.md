@@ -13,3 +13,6 @@ Testar exação do redis
 
 Conectar no servidor de outro server <br>
 - redis-cli -h ip_servidor_remoto -p 6379 -a "senha_do_redes" 
+
+Exibir informações do servidor <br>
+- INFO 
