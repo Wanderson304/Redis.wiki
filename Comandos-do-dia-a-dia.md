@@ -3,4 +3,7 @@
 Conectar no Redis <br>
 - redis-cli
 
-Obs: se você configurou uma senha para o redis então após se conectar você precisa se autenticar usando o comando: auth sua_senha [Enter]
+[[Obs:]] se você configurou uma senha para o redis então após se conectar você precisa se autenticar usando o comando: auth sua_senha [Enter]
+
+Se autenticar após logar conectar <br>
+- auth sua_senha
