@@ -7,3 +7,6 @@ Conectar no Redis <br>
 
 Se autenticar após logar conectar <br>
 - auth sua_senha
+
+Testar exação do redis
+- ping <br>
