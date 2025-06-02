@@ -10,3 +10,6 @@ Se autenticar após logar conectar <br>
 
 Testar exação do redis
 - ping <br>
+
+Conectar no servidor de outro server <br>
+- redis-cli -h ip_servidor_remoto -p 6379 -a "senha_do_redes" 
